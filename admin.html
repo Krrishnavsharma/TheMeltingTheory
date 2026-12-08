@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Counter | The Melting Theory</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="Back to website" width="52" height="50"><span>Owner's counter</span></a>
+  <div id="views" role="group" aria-label="Sections" hidden>
+    <button data-tab="bill">New bill</button>
+    <button data-tab="orders">Orders</button>
+    <button data-tab="insights">Insights</button>
+  </div>
+  <button class="link" id="logout" hidden>Log out</button>
+</header>
+<p id="mode"></p>
+<main id="app"></main>
+<dialog id="receipt" aria-label="Receipt"></dialog>
+<script src="js/config.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/store.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

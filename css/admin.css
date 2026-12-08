@@ -1,0 +1,42 @@
+#views{display:flex;gap:.4rem}
+#views button{border:2px solid var(--cocoa);background:none;border-radius:99px;padding:.35rem .9rem;font-weight:500}
+#views button[aria-pressed=true]{background:var(--cocoa);color:var(--cream)}
+#mode{margin:0;padding:.5rem 16px;background:var(--cream);text-align:center;font-size:.9rem}
+#mode:empty{display:none}
+#app{max-width:1120px;margin:0 auto;padding:1.5rem 16px 4rem}
+.narrow{max-width:360px;margin:3rem auto}
+.pos{display:grid;grid-template-columns:1fr 380px;gap:2rem;align-items:start}
+#tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem;margin-top:.8rem}
+#tiles button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:2px solid var(--sage);background:#fff;border-radius:14px;padding:.7rem}
+#tiles button:active{background:var(--sage-light)}
+#tiles b{font-weight:600;line-height:1.2}
+#slip{background:var(--sage-light);border-radius:22px;padding:1.2rem}
+#qr img,#qr canvas{margin:0 auto 1rem}
+.stats{display:flex;flex-wrap:wrap;gap:1rem}
+.stats p{flex:1 1 180px;background:var(--sage-light);border-radius:18px;padding:1rem;margin:0}
+.stats strong{display:block;font-size:1.7rem;line-height:1.2}
+.actions{margin:1rem 0}
+.actions label{margin:0;font-size:.9rem}
+.actions select{display:inline-block;width:auto;margin-left:.4rem;padding:.3rem .5rem}
+.order{border-top:2px dashed var(--sage);padding:.4rem 0}
+.order h3 small{font-weight:400;font-size:.9rem}
+.order p{margin:.4rem 0}
+.order.cancelled{opacity:.55}
+.warn{background:#f7d9c9;border-radius:10px;padding:.5rem .8rem}
+.insight{background:var(--cream);border-radius:14px;padding:.8rem 1rem}
+.bar{display:grid;grid-template-columns:5rem 1fr 3rem;gap:.6rem;align-items:center;font-size:.92rem}
+.bar i{height:.8rem;background:var(--sage-light);border-radius:9px;overflow:hidden}
+.bar b{display:block;height:100%;background:var(--cocoa)}
+.bar em{font-style:normal;text-align:right}
+#receipt{width:min(360px,94vw);border-radius:18px}
+#paper{text-align:center}
+#paper h2{font-size:1.7rem}
+#paper table{width:100%;border-collapse:collapse;text-align:left;border-top:2px dashed var(--cocoa)}
+#paper td,#paper th{padding:.3rem 0;vertical-align:top}
+#paper td+td,#paper th+th{text-align:right;white-space:nowrap}
+@media (max-width:800px){.pos{grid-template-columns:1fr}#views{order:3;width:100%}header{flex-wrap:wrap}}
+@media print{
+  body>:not(#receipt){display:none}
+  #receipt{position:static;border:0;padding:0;width:72mm;max-width:100%;margin:0}
+  #receipt .actions{display:none}
+}
