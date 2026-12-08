@@ -11,6 +11,6 @@ const CONFIG = {
   /* Paste both from Supabase (see README) to make orders and insights
      reach the owner from every customer's phone. Empty = demo mode.
      Use only the public "anon" / "publishable" key, never the secret one. */
-  supabaseUrl: "https://ejehmtztnrawwogfdkcs.supabase.co/rest/v1/",
+  supabaseUrl: "https://ejehmtztnrawwogfdkcs.supabase.co",
   supabaseKey: "sb_publishable_RQCf-6Mg9QYCtRFTLz-OdA__FdKaVD-"
 };
